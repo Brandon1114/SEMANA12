@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\Sem_12\Semana_12\obj\Debug\Semana_12.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\Sem_12\Semana_12\obj\Debug\Semana_12.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\Sem_12\Semana_12\bin\Debug\Semana_12.exe.config
+C:\Users\UPN\Desktop\Sem_12\Semana_12\bin\Debug\Semana_12.exe
+C:\Users\UPN\Desktop\Sem_12\Semana_12\bin\Debug\Semana_12.pdb
+C:\Users\UPN\Desktop\Sem_12\Semana_12\obj\Debug\Semana_12.exe
+C:\Users\UPN\Desktop\Sem_12\Semana_12\obj\Debug\Semana_12.pdb
+C:\Users\UPN\Desktop\Sem_12\Semana_12\obj\Debug\Semana_12.exe.config

@@ -1,0 +1,8 @@
+C:\Users\UPN\Desktop\Sem_12\Ejercicio01_J\bin\Debug\Ejercicio01_J.exe.config
+C:\Users\UPN\Desktop\Sem_12\Ejercicio01_J\bin\Debug\Ejercicio01_J.exe
+C:\Users\UPN\Desktop\Sem_12\Ejercicio01_J\bin\Debug\Ejercicio01_J.pdb
+C:\Users\UPN\Desktop\Sem_12\Ejercicio01_J\obj\Debug\Ejercicio01_J.csproj.AssemblyReference.cache
+C:\Users\UPN\Desktop\Sem_12\Ejercicio01_J\obj\Debug\Ejercicio01_J.csproj.CoreCompileInputs.cache
+C:\Users\UPN\Desktop\Sem_12\Ejercicio01_J\obj\Debug\Ejercicio01_J.exe
+C:\Users\UPN\Desktop\Sem_12\Ejercicio01_J\obj\Debug\Ejercicio01_J.pdb
+C:\Users\UPN\Desktop\Sem_12\Ejercicio01_J\obj\Debug\Ejercicio01_J.exe.config

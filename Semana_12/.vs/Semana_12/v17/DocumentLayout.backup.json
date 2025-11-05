@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\UPN\\Desktop\\Sem_12\\Semana_12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25F6976E-315A-4271-A718-26FB3F9B77B7}|Semana_12.csproj|c:\\users\\upn\\desktop\\sem_12\\semana_12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25F6976E-315A-4271-A718-26FB3F9B77B7}|Semana_12.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25F6976E-315A-4271-A718-26FB3F9B77B7}|Semana_12.csproj|c:\\users\\upn\\desktop\\sem_12\\semana_12\\clasemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25F6976E-315A-4271-A718-26FB3F9B77B7}|Semana_12.csproj|solutionrelative:clasemenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClaseMenu.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\Sem_12\\Semana_12\\ClaseMenu.cs",
+              "RelativeDocumentMoniker": "ClaseMenu.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\Sem_12\\Semana_12\\ClaseMenu.cs",
+              "RelativeToolTip": "ClaseMenu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T14:32:50.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\UPN\\Desktop\\Sem_12\\Semana_12\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\UPN\\Desktop\\Sem_12\\Semana_12\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwDAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T13:51:44.927Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
